@@ -16,7 +16,7 @@
       
       <guid>http://localhost:1313/posts/hello-world/</guid>
       <description>My first blog post on the new site.</description>
-      
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/hello-world/feature.jpeg" />
     </item>
     
   </channel>
