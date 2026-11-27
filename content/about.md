@@ -22,7 +22,7 @@ Since I've been a kid, I hard to urge to take things apart. I started on compute
 
 From backend code, data analytics and Google Cloud, to now embedded systems, I pick up new things fairly quickly and love to dig in and go deep.
 
-## Recent experience
+## Experience
 
 **2025 - Present: Embedded Developer — Mono Technologies**
 - Help guide the new products concepts and implementation from firmware/software angle.

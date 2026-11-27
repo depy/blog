@@ -1,0 +1,43 @@
+/* Catppuccin Mocha syntax highlighting (overrides Blowfish's github-dark chroma) */
+html.dark .codeblock-title { background-color: #181825; border-color: #313244; }
+html.dark .bg, html.dark .chroma { color: #cdd6f4; background-color: #181825; }
+html.dark .chroma .err { color: #f38ba8; }
+html.dark .chroma .hl { background-color: #313244; }
+html.dark .chroma .lnt, html.dark .chroma .ln { color: #7f849c; }
+html.dark .chroma .k, html.dark .chroma .kd, html.dark .chroma .kn,
+html.dark .chroma .kp, html.dark .chroma .kr { color: #cba6f7; }
+html.dark .chroma .kc { color: #fab387; }
+html.dark .chroma .kt { color: #f9e2af; }
+html.dark .chroma .n, html.dark .chroma .nx, html.dark .chroma .nn { color: #cdd6f4; }
+html.dark .chroma .na { color: #f9e2af; }
+html.dark .chroma .nc, html.dark .chroma .ne { color: #f9e2af; }
+html.dark .chroma .no { color: #fab387; }
+html.dark .chroma .nd { color: #fab387; }
+html.dark .chroma .ni, html.dark .chroma .nl { color: #74c7ec; }
+html.dark .chroma .nt { color: #cba6f7; }
+html.dark .chroma .nb, html.dark .chroma .bp { color: #89dceb; }
+html.dark .chroma .nv, html.dark .chroma .vc, html.dark .chroma .vg,
+html.dark .chroma .vi, html.dark .chroma .vm { color: #f5e0dc; }
+html.dark .chroma .nf, html.dark .chroma .fm { color: #89b4fa; }
+html.dark .chroma .s, html.dark .chroma .sa, html.dark .chroma .sb,
+html.dark .chroma .sc, html.dark .chroma .dl, html.dark .chroma .sd,
+html.dark .chroma .s2, html.dark .chroma .sh, html.dark .chroma .si,
+html.dark .chroma .sx, html.dark .chroma .s1, html.dark .chroma .ss { color: #a6e3a1; }
+html.dark .chroma .se { color: #89b4fa; }
+html.dark .chroma .sr { color: #94e2d5; }
+html.dark .chroma .m, html.dark .chroma .mb, html.dark .chroma .mf,
+html.dark .chroma .mh, html.dark .chroma .mi, html.dark .chroma .il,
+html.dark .chroma .mo { color: #fab387; }
+html.dark .chroma .o, html.dark .chroma .ow { color: #89dceb; }
+html.dark .chroma .p { color: #9399b2; }
+html.dark .chroma .c, html.dark .chroma .ch, html.dark .chroma .cm,
+html.dark .chroma .c1, html.dark .chroma .cs, html.dark .chroma .cp,
+html.dark .chroma .cpf { color: #6c7086; font-style: italic; }
+html.dark .chroma .gd { color: #f38ba8; }
+html.dark .chroma .gi { color: #a6e3a1; }
+html.dark .chroma .gh, html.dark .chroma .gu { color: #fab387; font-weight: bold; }
+html.dark .chroma .ge { font-style: italic; }
+html.dark .chroma .gs { font-weight: bold; }
+
+/* Text selection */
+::selection { background-color: rgba(88, 91, 112, 0.6); color: #cdd6f4; }
